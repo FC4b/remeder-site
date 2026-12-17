@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Remeder — page not found</title>
+<link rel="icon" type="image/png" href="/favicon.png">
+<style>
+  :root {
+    --canvas: #fcfbf8;
+    --surface: #ffffff;
+    --ink: #102238;
+    --slate: #637087;
+    --line: #e4e9ec;
+    --accent: #28664d;
+    --tint: #eff5f1;
+    --apricot: #e9a277;
+    --apricot-soft: #fff1e5;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --canvas: #0f1715;
+      --surface: #16211e;
+      --ink: #eef2f1;
+      --slate: #a3b1ae;
+      --line: #2a3634;
+      --accent: #a8cdb8;
+      --tint: #17241f;
+      --apricot: #e9a277;
+      --apricot-soft: #2a2119;
+    }
+  }
+  :root[data-theme="dark"] {
+    --canvas: #0f1715;
+    --surface: #16211e;
+    --ink: #eef2f1;
+    --slate: #a3b1ae;
+    --line: #2a3634;
+    --accent: #a8cdb8;
+    --tint: #17241f;
+    --apricot: #e9a277;
+    --apricot-soft: #2a2119;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 56px 20px 72px;
+    background: var(--canvas);
+    color: var(--ink);
+    font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans Thai", sans-serif;
+  }
+  main { max-width: 640px; margin: 0 auto; }
+  .mark { display: block; width: 88px; height: auto; margin: 0 0 24px; }
+  /* The mark's outer arch is ink navy, which a dark page swallows: on dark,
+     it sits on a light tile, as the app's launcher icon does. */
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) .mark { width: 112px; padding: 12px; background: #fcfbf8; border-radius: 20px; }
+  }
+  :root[data-theme="dark"] .mark { width: 112px; padding: 12px; background: #fcfbf8; border-radius: 20px; }
+  h1 {
+    font: 600 44px/1.1 "Newsreader", Georgia, "Times New Roman", serif;
+    letter-spacing: -0.02em;
+    margin: 0 0 12px;
+  }
+  .lede { font-size: 20px; color: var(--slate); margin: 0 0 32px; }
+  p { margin: 0 0 16px; }
+  ul.features { list-style: none; padding: 0; margin: 32px 0; border-top: 1px solid var(--line); }
+  ul.features li { padding: 16px 0; border-bottom: 1px solid var(--line); }
+  ul.features strong { display: block; font-weight: 600; }
+  ul.features span { color: var(--slate); }
+  .status {
+    display: inline-block;
+    background: var(--tint);
+    color: var(--accent);
+    border-radius: 999px;
+    padding: 6px 14px;
+    font-size: 15px;
+    font-weight: 600;
+    margin: 0 0 24px;
+  }
+  .note {
+    background: var(--apricot-soft);
+    border: 1px solid color-mix(in srgb, var(--apricot) 45%, var(--line));
+    border-radius: 16px;
+    padding: 16px 20px;
+    margin: 8px 0 40px;
+    font-size: 15px;
+  }
+  .note p { margin: 0; }
+  h2 { font-size: 15px; font-weight: 600; color: var(--slate); text-transform: uppercase; letter-spacing: 0.06em; margin: 0 0 8px; }
+  nav ul, .contact { list-style: none; padding: 0; margin: 0 0 32px; }
+  nav li, .contact li { padding: 6px 0; }
+  a { color: var(--accent); text-underline-offset: 3px; }
+  footer { border-top: 1px solid var(--line); padding-top: 20px; color: var(--slate); font-size: 14px; }
+</style>
+</head>
+<body>
+<main>
+<p><a href="/"><img src="/remeder-mark.png" alt="Remeder" width="56" height="56"></a></p>
+<section id="invite" hidden>
+<h1>You have an invitation to Remeder</h1>
+<p>Someone wants to share their medicine reminders with you in Remeder, so
+you can see their doses and record one for them.</p>
+<ol>
+<li>Install Remeder for Android from
+<a href="https://play.google.com/store/apps/details?id=app.remeder.mobile">Google Play</a>,
+and sign in.</li>
+<li>Open Remeder and go to <strong>Profile</strong>, <strong>Shared with me</strong>,
+<strong>Accept an invitation</strong>.</li>
+<li>Paste this page's link there, or scan the QR code on their phone.</li>
+</ol>
+<p id="copy-row" hidden><button type="button" id="copy">Copy this link</button>
+<span id="copied" role="status"></span></p>
+<p class="small">The link works once. If it has expired, ask them for a new one.</p>
+</section>
+<section id="missing">
+<h1>Page not found</h1>
+<p>There is nothing at this address. Remeder's pages are listed on the
+<a href="/">home page</a>.</p>
+<p class="small">Opened an invitation link? Open Remeder and go to Profile,
+Shared with me, Accept an invitation, and paste the link there.</p>
+</section>
+</main>
+<script>
+(function () {
+  var invite = document.getElementById('invite');
+  var missing = document.getElementById('missing');
+  if (missing) {
+    var isInvite = /^\/invite\/[A-Za-z0-9_-]+\/?$/.test(location.pathname);
+    invite.hidden = !isInvite;
+    missing.hidden = isInvite;
+    if (isInvite) document.title = 'Remeder — an invitation';
+  }
+  if (!navigator.clipboard) return;
+  document.getElementById('copy-row').hidden = false;
+  document.getElementById('copy').addEventListener('click', function () {
+    navigator.clipboard.writeText(location.href).then(function () {
+      document.getElementById('copied').textContent = ' Copied.';
+    });
+  });
+})();
+</script>
+</body>
+</html>

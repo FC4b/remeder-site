@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Remeder — Privacy Policy</title>
+<style>
+  :root {
+    --ink: #16211f;
+    --slate: #5a6b68;
+    --line: #e4e9ec;
+    --paper: #fbfaf7;
+    --accent: #2f6f6b;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --ink: #eef2f1;
+      --slate: #a3b1ae;
+      --line: #2a3634;
+      --paper: #121817;
+      --accent: #7fc8c2;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 48px 20px 96px;
+    background: var(--paper);
+    color: var(--ink);
+    font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  }
+  main { max-width: 720px; margin: 0 auto; }
+  h1 { font-size: 32px; line-height: 1.2; margin: 0 0 8px; letter-spacing: -0.02em; }
+  h2 { font-size: 20px; margin: 40px 0 12px; letter-spacing: -0.01em; }
+  h3 { font-size: 16px; margin: 24px 0 8px; }
+  .meta { color: var(--slate); font-size: 14px; margin: 0 0 32px; }
+  a { color: var(--accent); }
+  ul { padding-left: 20px; }
+  li { margin: 6px 0; }
+  table { border-collapse: collapse; width: 100%; margin: 16px 0; font-size: 15px; }
+  th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { font-weight: 600; }
+  .note {
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    padding: 16px 20px;
+    margin: 24px 0;
+    background: color-mix(in srgb, var(--accent) 6%, transparent);
+  }
+  .wrap { overflow-x: auto; }
+  footer { margin-top: 56px; padding-top: 24px; border-top: 1px solid var(--line); color: var(--slate); font-size: 14px; }
+</style>
+</head>
+<body>
+<main>
+
+<h1>Remeder Privacy Policy</h1>
+<p class="meta">Last updated 16 December 2026</p>
+
+<p>Remeder is a medication reminder app. It stores the medicines you choose to track, for yourself or for someone in your care, reminds you when a dose is due, and keeps a record of the doses you mark as taken or skipped. It can read a medicine's label from a photo or look up the barcode on its box, and it lets you share a person's medicines with someone who helps look after them. Remeder is free to use with small ads; Remeder Plus is an optional subscription with no ads. This policy explains what the app collects, where it goes, and how you can remove it.</p>
+
+<div class="note">
+  <strong>Remeder is not a medical device.</strong> It does not provide medical advice, diagnosis, or treatment, and it is not a substitute for a pharmacist or doctor. Always follow the directions on your prescription.
+</div>
+
+<h2>Who is responsible for your data</h2>
+<p>Remeder is operated by the developer of the app, acting as the data controller for the information described below. Contact details are at the bottom of this page.</p>
+
+<h2>What Remeder collects</h2>
+<p>Almost everything below is information <em>you</em> enter or generate by using the app. There are two exceptions. Google Play tells Remeder about a Remeder Plus subscription (see <a href="#plus">Remeder Plus and payments</a>). And on the free plan, Google's ad software in the app collects information about your phone and how the app is used, never your health records (see <a href="#ads">Advertising</a>). Remeder has no separate analytics or crash-reporting service. It does not buy data about you, and receives none from anyone else.</p>
+
+<div class="wrap">
+<table>
+  <thead>
+    <tr><th>Category</th><th>What it includes</th><th>Why</th></tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Account</td>
+      <td>Email address and a password, handled by Google Firebase Authentication. Remeder never sees or stores your password itself.</td>
+      <td>To sign you in and keep your data attached to you across devices.</td>
+    </tr>
+    <tr>
+      <td>Profiles</td>
+      <td>Display name, and optionally date of birth, gender, country, blood type, allergies, and medical conditions. You can create more than one profile, for example for a family member in your care.</td>
+      <td>To label whose medicines are whose, and to warn you about entries that conflict with a recorded allergy.</td>
+    </tr>
+    <tr>
+      <td>Health data</td>
+      <td>Medicine names, dosages, forms, schedules, treatment courses, supplies and expiry dates, and your dose history — which doses were taken, skipped, or snoozed, and when.</td>
+      <td>This is the core of the app. It drives your reminders, your adherence view, and refill and expiry alerts.</td>
+    </tr>
+    <tr>
+      <td>Label photos</td>
+      <td>Photos of a medicine's label or package, only when you scan one. See <a href="#scanning">Prescription scanning</a>.</td>
+      <td>To fill in a new medicine's details for you to check.</td>
+    </tr>
+    <tr>
+      <td>Cloud scan count</td>
+      <td>Only if you have labels read in the cloud: how many your account has had read this calendar month — your account ID, the month, and a number. No photos, and nothing that was read from them.</td>
+      <td>To share the free cloud-reading capacity fairly: each account has a number of cloud readings a month.</td>
+    </tr>
+    <tr>
+      <td>Sharing</td>
+      <td>If you share a person, or someone shares one with you: the name and email address of each account given access, its role, when access began and ends, and a record of invitations, acceptances, removals, and doses recorded by someone else. See <a href="#sharing">Sharing a person</a>.</td>
+      <td>So you can see, and control, who can see a person's medicines.</td>
+    </tr>
+    <tr>
+      <td>Device push token</td>
+      <td>An identifier that Firebase Cloud Messaging gives your phone, stored with your account along with whether the phone is Android or iOS. It is registered whenever you allow Remeder to show notifications.</td>
+      <td>To deliver check-in alerts about a person shared with you, and to keep your phone up to date when someone else records a dose.</td>
+    </tr>
+    <tr>
+      <td>Care team</td>
+      <td>If you choose to add them: the name, relationship, and phone number of a doctor, pharmacist, or carer.</td>
+      <td>So the contact is available to you inside the app. Remeder does not contact these people.</td>
+    </tr>
+    <tr>
+      <td>Settings</td>
+      <td>Reminder preferences, meal times, label-reading choice, notification and app-lock settings.</td>
+      <td>To schedule reminders at times that suit you and to work the way you chose.</td>
+    </tr>
+    <tr>
+      <td>Subscription</td>
+      <td>Your plan and its state, and a coded billing identifier made for your account, even if you never subscribe. If you buy Remeder Plus, Google Play's records of the purchase. No card or payment details. See <a href="#plus">Remeder Plus and payments</a>.</td>
+      <td>To give you what you paid for, and to keep it right when the subscription renews, ends, or is refunded.</td>
+    </tr>
+    <tr>
+      <td>Advertising (free plan only)</td>
+      <td>Collected by Google's ad software, not by Remeder: your network (IP) address and an approximate location worked out from it; your phone's advertising ID, app set ID and other device or account identifiers; how the app and its ads are used, such as app launches and taps; and diagnostics such as crash logs and performance. See <a href="#ads">Advertising</a>.</td>
+      <td>Google uses it to show non-personalised ads, limit how often each is shown, measure and analyse ads, and prevent fraud.</td>
+    </tr>
+  </tbody>
+</table>
+</div>
+
+<h3>Data that stays only on your device</h3>
+<ul>
+  <li><strong>Reminders.</strong> Dose reminders are scheduled by your phone's own alarm and notification system. The content of a reminder is not sent to any server.</li>
+  <li><strong>Label photos.</strong> From version 1.12.0 every label is read on the phone, and the photos are deleted when you finish the scan.</li>
+  <li><strong>What you type to find a medicine.</strong> Suggestions come from a list of medicines built into the app, so what you type is not sent anywhere.</li>
+  <li><strong>The on-device reading model</strong>, once downloaded.</li>
+  <li><strong>Cached data and preferences</strong>, held in local app storage so the app works without a connection.</li>
+  <li><strong>Biometric app lock.</strong> If you enable it, the check is performed by your phone. Remeder never receives your fingerprint or face data.</li>
+</ul>
+
+<h3>What Remeder does not collect</h3>
+<ul>
+  <li>No location from your phone. Remeder never asks for the location permission. (On the free plan, Google's ad software works out an approximate location from your network address, as any website can; see <a href="#ads">Advertising</a>.) A label photo that a version before 1.12.0 sent to be read left without the location and camera details the phone stored in it.</li>
+  <li>No contacts or files, and no photos other than those you take or choose for a scan.</li>
+  <li>No audio. Remeder does not use the microphone.</li>
+  <li>Nothing you record — medicines, doses, conditions, allergies, or the people in your care — is used for advertising, and no data is sold to anyone.</li>
+</ul>
+
+<h2 id="consent">Your consent to keep health information</h2>
+<p>
+  When you create an account, we ask you separately whether Remeder may keep
+  the health information you add — your medicines, doses, stock and other
+  health details, about you and anyone you add — on its server, which runs on
+  Google Cloud in Oregon, USA. If you already had an account, we ask you once
+  in the app.
+</p>
+<p>
+  We keep a record of your answer: which version of the wording you saw, when
+  you agreed by your phone's clock and ours, where in the app you were asked,
+  and the app version, platform and language. We record your acceptance of the
+  Terms and this Privacy Policy the same way.
+</p>
+<p>
+  When you add someone else, such as a child or a parent you care for, you
+  confirm that you have the right to keep their information for them.
+</p>
+<p>
+  You can withdraw your consent at any time by deleting your account in
+  Profile → Privacy &amp; security. That deletes your records and these consent
+  records. If you do not agree, you can export your data or sign out; we
+  delete nothing unless you choose to delete your account.
+</p>
+<p>
+  If we change what we ask you to agree to, we will ask you again in the app.
+  Your data export includes your consent records.
+</p>
+
+<h2>Where your data is stored</h2>
+<p>Your sign-in is handled by Google Firebase Authentication. The data listed above is stored in Remeder's own database, Cloud SQL for PostgreSQL on Google Cloud in Oregon, United States. Both are operated by Google LLC. Data is encrypted in transit and encrypted at rest by Google. The database lets each signed-in account read and change only its own records. Your phone keeps a copy of your records so the app works without a connection. The copy is not included in phone backups, and the app deletes it when you sign out or delete your account. What someone you share a person with can see is served to them by Remeder's server, which shows them only what is described under <a href="#sharing">Sharing a person</a>.</p>
+<p>Until 24 October 2026 these records were kept in Cloud Firestore, Firebase's database. They were not moved to the new database. Cloud Firestore was emptied on 24 October 2026, and the database itself was deleted on 25 October 2026.</p>
+<p>Remeder's server runs on Google Cloud in Oregon, United States. It keeps your records in the database above, looks up medicine barcodes, runs sharing, sends check-in alerts, and relays label photos for cloud reading from versions before 1.12.0. It does not store photos. If you used cloud reading, your cloud scan count is kept in the same database with your account. Like any web service it keeps request logs — the time, the network address a request came from, which part of the service was asked for, and for sharing, the account and person it concerned — which Google Cloud deletes after 30 days.</p>
+<p>Google acts as a processor for this data. See <a href="https://firebase.google.com/support/privacy" rel="noopener">Firebase's privacy documentation</a> and the <a href="https://cloud.google.com/terms/cloud-privacy-notice" rel="noopener">Google Cloud Privacy Notice</a> for details of their handling. Your data may therefore be processed in countries other than your own, including the United States.</p>
+
+<h2 id="scanning">Prescription scanning</h2>
+<p>You can add a medicine by photographing its label or package. A label photo can show the patient's name, the hospital or pharmacy, and the medicine, so Remeder reads it on your phone.</p>
+<h3>On your phone</h3>
+<p>An AI model on your phone reads the photo, and the photo never leaves the phone. The model is downloaded once, from Hugging Face (2.6 GB, or 3.7 GB for the larger model you can choose). That download is an ordinary file request: Hugging Face sees your network address, as any website would, and nothing about you or your medicines.</p>
+<h3>In the cloud (versions before 1.12.0 only)</h3>
+<p>From version 1.12.0 Remeder reads every label on your phone and sends no label photo anywhere. Earlier versions offered <strong>Cloud AI</strong>: if you chose it in Label Processing, or allowed the cloud to read a label when your phone could not, the photos were sent to Remeder's server, which passed them to <strong>Cloudflare Workers AI</strong>. There, Gemma — an openly published AI model, run by Cloudflare on its own hardware — read them and returned the medicine's details. While those versions are still in use, this is how it works:</p>
+<ul>
+  <li>Before a photo is sent, the location and camera details stored in it are removed.</li>
+  <li>Remeder's server does not keep the photos or what was read from them.</li>
+  <li>Remeder's server counts how many labels your account has had read in the cloud this calendar month — your account ID, the month, and a number — because the free capacity is shared, and each account has a number of cloud readings a month. A reading counts only if it found a medicine. The count starts again on the 1st of each month and is deleted with your account.</li>
+  <li>Cloudflare's <a href="https://developers.cloudflare.com/workers-ai/platform/privacy/" rel="noopener">Workers AI terms</a> say it does not retain what it is sent after the request is answered, and does not use it to train AI models, except where the law requires it to retain something.</li>
+  <li>The photos are not sent to Google or to any other AI company.</li>
+</ul>
+<p>Whichever way a label is read, you check every value before the medicine is added, and the photos on your phone are deleted when you finish.</p>
+
+<h2 id="barcodes">Scanning a medicine's barcode</h2>
+<p>You can also add a medicine by scanning the barcode on its box, or by typing the number printed under it.</p>
+<ul>
+  <li>The camera reads the barcode on your phone. No picture is taken, kept, or sent.</li>
+  <li>Remeder first looks for the number among the boxes already on your account. If it is not there, only the number is sent to Remeder's server, with your sign-in, to find which medicine it is.</li>
+  <li>The server answers from its own copy of the US National Library of Medicine's medicine list (RxNorm) and from a list of how shops in Thailand name some boxes. For a US product code it does not hold, the server asks the Library's RxNav service, sending the product code alone, never your account or your phone's network address. It keeps the Library's answer for that code, not who asked.</li>
+  <li>Like every request to the server, the lookup appears in its request log, which is deleted after 30 days.</li>
+  <li>If you add the medicine, the box's barcode, and its lot number where the code carries one, are saved with it like the rest of its details, so the same box scanned again is recognised.</li>
+</ul>
+<p>A barcode fills in at most the medicine's name, form and strength. You choose the dose and when it is taken.</p>
+
+<h2 id="sharing">Sharing a person</h2>
+<p>You can let someone who helps look after a person — a family member or a carer — see that person's medicines from their own Remeder account.</p>
+<ul>
+  <li><strong>How it starts.</strong> You create an invitation, confirming that the person has agreed to it, and send the link or code yourself, or show it as a QR code for their phone to scan. The invitation carries a name for you, filled in with your first name, which you can change before you send it. The person you invite sees that name when they accept, and it stays beside the shared person in their app for as long as they have access. An invitation expires after 24 hours unless accepted. Access lasts 90 days unless you choose otherwise (at most a year), and at most five accounts can have access to one person.</li>
+  <li><strong>What they see.</strong> The person's name, avatar, and colour, and their doses from 14 days back to 7 days ahead: each medicine's name, when it is due, whether it was confirmed, and who recorded it. They do not see the person's date of birth, allergies, conditions, or notes, nor stock or anyone else on your account.</li>
+  <li><strong>What they can do.</strong> A <em>viewer</em> can only look. A <em>caregiver</em> can also record a dose as taken, skipped, or not taken, which appears in your records with their name.</li>
+  <li><strong>Check-in alerts.</strong> Someone with access can turn on alerts. If a dose has not been confirmed some time after it was due, their phone gets a notification naming the person and the dose time — not the medicine. A record of each alert is kept for 30 days so it is not sent twice.</li>
+  <li><strong>What you see about them.</strong> Their name and email address, their role, and when their access began and ends.</li>
+  <li><strong>Ending it.</strong> You can remove one person's access, or everyone's, at any time, and someone given access can give it up.</li>
+</ul>
+
+<h2 id="plus">Remeder Plus and payments</h2>
+<p>Remeder Plus is an optional yearly subscription, bought on Android through Google Play. Google handles the payment. Remeder never receives your card number, bank details, or other payment credentials.</p>
+<ul>
+  <li><strong>What Remeder keeps.</strong> Your plan and its state (free or Plus; active, pending, in a grace period, on hold, paused, cancelled, expired, or revoked), which subscription and offer you have, when the current period began and ends, and whether it renews. For each purchase: the purchase token Google Play gives it and a hash of that token, its order number, when it started and when it expires, which earlier purchase it replaced or which later one replaced it, whether it has been confirmed to Google Play, and when Remeder last checked it with Google Play.</li>
+  <li><strong>How a purchase is tied to you.</strong> Remeder's server makes a coded identifier from your account and keeps it with your plan, even if you never subscribe; your phone keeps a copy. The app gives it to Google Play when you start buying Plus, even if you then cancel, so a purchase can be matched to your account without Google Play being told your Remeder account.</li>
+  <li><strong>How it is checked.</strong> Remeder's server asks Google Play about each purchase, and Google Play tells the server when a subscription changes: when it renews, is cancelled, is refunded, or fails to renew. Google Play's answers can also include your billing country, the price, and why a subscription was cancelled, with any comment you gave Google; Remeder does not keep these. Nothing about your health is part of this.</li>
+  <li><strong>Plus given by hand.</strong> If Remeder gives your account Plus directly, or takes it back — for a tester, say, or after a support request — we record that, when it ends, the reason, who did it, and when. Your data export includes this record, apart from who did it.</li>
+  <li><strong>Who sees it.</strong> People you share a person with cannot see your plan or your purchases, and you cannot see theirs. Remeder's server reads your plan to give you Plus's features, and Remeder's developer can see it when managing subscriptions or answering a request from you.</li>
+  <li><strong>Renewing and cancelling.</strong> Plus renews each year until you cancel it in Google Play. Uninstalling the app does not cancel it.</li>
+  <li><strong>When you delete your account.</strong> Remeder's server asks Google Play to stop renewing each subscription on record for your account that could still renew, then deletes your plan and purchase records with the account. If Google Play does not confirm a cancellation, the server keeps, apart from your account, the purchase token, a hash of it, which subscription it is, and when to try again. That record is set to expire 7 days after the deletion and is removed at the next clean-up after that, or sooner once the cancellation goes through. The server's log of a failed attempt can name your account, and is deleted after 30 days with the other request logs.</li>
+  <li><strong>Check Google Play yourself.</strong> The app warns you before you delete your account when what it knows says a subscription may still be running, or when it cannot tell. Check Google Play Subscriptions even if no warning appears: a purchase made moments before may not be on record yet.</li>
+  <li><strong>Google's own record.</strong> Google keeps its own record of your purchase, under the Google Play Terms of Service and Google's Privacy Policy.</li>
+  <li>Your data export includes your plan, its state, when the current period ends, and whether it renews. It does not include the purchase token or the coded identifier.</li>
+</ul>
+
+<h2 id="ads">Advertising</h2>
+<p>On the free plan, Remeder shows small banner ads from <strong>Google AdMob</strong>: one on Today, below the day's doses, and one on the sheet a reminder opens, below the doses and above the buttons at its foot. Ads never cover the screen. The reminder sheet keeps the banner's space from the moment it opens, so an ad loading or going away never moves a button. Remeder Plus has no ads.</p>
+<ul>
+  <li><strong>Nothing about your health goes to the ad service.</strong> An ad request carries no medicine names, doses, conditions, allergies, names of people, or keywords from anything you have recorded. Google knows the ad is shown in Remeder, as it knows which app shows any ad, and nothing more about what is in it.</li>
+  <li><strong>Ads are not personalised.</strong> Remeder asks Google only for non-personalised ads. They are chosen from the app they appear in and your general location, such as your city, never from your activity in other apps and websites or from a profile of your interests.</li>
+  <li><strong>What Google's ad software collects.</strong> Even for non-personalised ads, the Google Mobile Ads SDK in the app collects your network (IP) address and an approximate location worked out from it; your phone's advertising ID, app set ID and other device or account identifiers; how the app and its ads are used, such as app launches and taps; and diagnostics such as crash logs and performance. Google uses this for advertising, measuring and analysing ads, and preventing fraud, under its own privacy policy: see <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">How Google uses information from sites or apps that use its services</a>.</li>
+  <li><strong>Only on a plan confirmed as free.</strong> Ads are allowed only once Remeder's server has confirmed that your account is on the free plan. The app may keep using that answer while it is offline or checking again, so a change made on another phone, such as buying Plus, can take a little while to reach this one. With no confirmed answer, or once the app knows you have Plus, no ad is requested.</li>
+  <li><strong>Your choices.</strong> Before asking for ads, the app checks with Google whether you must be asked first. Where the law gives you a choice — consent in the European Economic Area, the United Kingdom and Switzerland, and opting out under some US state laws — Google's form asks you, unless you have already answered. Where Google offers a way to change your answer, <strong>Profile → Privacy &amp; security → Ad privacy choices</strong> opens it.</li>
+  <li><strong>Your advertising ID.</strong> You can reset or delete it in your phone's settings (on most Android phones, Settings → Privacy → Ads, or Settings → Google → Ads). Once it is deleted, the ad software no longer receives it.</li>
+  <li><strong>Test builds.</strong> A debug build, and a test build made to show Google's test ads, shows only those, marked as test ads. A test build made with real ads follows this section like any other.</li>
+</ul>
+
+<h2>Who your data is shared with</h2>
+<p>Remeder does not sell your data, and nothing you record about medicines or health is shared for advertising. Data is disclosed only:</p>
+<ul>
+  <li><strong>To Google</strong>, through Firebase and Google Cloud, as the hosting, sign-in, and notification provider described above.</li>
+  <li><strong>To Google Play</strong>, for Remeder Plus: the coded account identifier when you start buying it, and the requests that check your subscription and, when you delete your account, cancel it. See <a href="#plus">Remeder Plus and payments</a>.</li>
+  <li><strong>To Google AdMob</strong>, on the free plan: what its ad software collects about your phone, described under <a href="#ads">Advertising</a>. Nothing you record.</li>
+  <li><strong>To Cloudflare</strong>, only the label photos of a scan you chose to have read in the cloud, in a version before 1.12.0, as described under <a href="#scanning">Prescription scanning</a>.</li>
+  <li><strong>To the US National Library of Medicine</strong>, only a US medicine's product code, when Remeder's server asks its RxNav service about a box it does not know, as described under <a href="#barcodes">Scanning a medicine's barcode</a>. Nothing about you is sent.</li>
+  <li><strong>To people you share a person with</strong>, as described under <a href="#sharing">Sharing a person</a>.</li>
+  <li><strong>To you</strong>, when you deliberately use an export or share feature — a calendar file, a Google Calendar event (which opens Google Calendar with the medicine and its schedule filled in), a PDF report, or a data export. You choose the recipient; Remeder does not send anything on its own.</li>
+  <li><strong>Where the law requires it</strong>, such as a valid legal order.</li>
+</ul>
+
+<h2>How long it is kept</h2>
+<p>Your data is kept for as long as your account exists. Delete your account and it is removed, as described below, with these exceptions:</p>
+<ul>
+  <li>A record that your account was deleted, and when, is kept so the deletion can be completed and confirmed.</li>
+  <li>If someone had shared a person with you, the doses you recorded for that person stay in their history, under your name, because they are part of that person's medication record. Your access, with your name and email on it, is removed.</li>
+  <li>Server request logs are deleted after 30 days, and check-in alert records after 30 days.</li>
+  <li>If Google Play did not confirm cancelling a subscription when you deleted your account, a record of the purchase token, apart from your account, is kept while the server tries again: it expires 7 days after the deletion and is removed at the next clean-up after that (see <a href="#plus">Remeder Plus and payments</a>).</li>
+  <li>Google keeps its own records of a purchase, and of what its ad software collected, under Google's own policies. Deleting your Remeder account does not delete them.</li>
+</ul>
+
+<h2>Your choices and rights</h2>
+<ul>
+  <li><strong>See and edit</strong> everything in the app at any time.</li>
+  <li><strong>Export</strong> your data from the app, so you have your own copy.</li>
+  <li><strong>Delete individual records</strong> — a medicine, a course, or a whole profile.</li>
+  <li><strong>Keep label photos on your phone.</strong> From version 1.12.0 they always stay there. In an earlier version, leave Label Processing on its on-device default.</li>
+  <li><strong>Stop sharing</strong> a person, or turn off check-in alerts, at any time.</li>
+  <li><strong>Change your ad choices</strong> in Profile → Privacy &amp; security → Ad privacy choices, where Google offers it; reset or delete your advertising ID in your phone's settings; or have no ads at all with Remeder Plus.</li>
+  <li><strong>Cancel Remeder Plus</strong> in Google Play at any time.</li>
+  <li><strong>Delete your account</strong> from Profile → Privacy &amp; security. This asks you to sign in again to confirm, then removes your profiles, medicines, schedules, dose history, sharing and invitations, push tokens, cloud scan count, and subscription records along with the account itself, including your access to anyone shared with you, and asks Google Play to stop a subscription renewing. It cannot be undone.</li>
+  <li><strong>Turn off reminders</strong> in the app, or revoke the notification and alarm permissions in your phone's settings.</li>
+</ul>
+<p>Depending on where you live, you may also have the right to object to or restrict processing, to data portability, or to complain to your local data protection authority. Write to the contact address below and we will respond.</p>
+
+<h2>Permissions Remeder asks for</h2>
+<ul>
+  <li><strong>Notifications</strong> — to show dose reminders and check-in alerts.</li>
+  <li><strong>Alarms &amp; reminders (exact alarms)</strong> — so a reminder arrives at the dose time rather than whenever the system next wakes. If you decline it, reminders still work but may be delayed.</li>
+  <li><strong>Full-screen notifications</strong> — so a critical reminder is visible on a locked screen.</li>
+  <li><strong>Run at startup</strong> — to restore your pending reminders after the phone restarts.</li>
+  <li><strong>Camera</strong> — to photograph a label, and to read a box's barcode or an invitation's QR code. For a label photo Remeder opens your phone's own camera app by default instead.</li>
+  <li><strong>Biometrics</strong> — used only if you turn on the app lock.</li>
+  <li><strong>Internet</strong> — to sign in, sync your data, download the reading model, share, and show ads on the free plan.</li>
+  <li><strong>Google Play billing</strong> — to buy Remeder Plus. You are not asked for it; Google Play shows its own purchase screen.</li>
+  <li><strong>Advertising ID</strong> — read by Google's ad software on the free plan. You are not asked for it; you can reset or delete it in your phone's settings.</li>
+</ul>
+
+<h2>Children</h2>
+<p>Remeder is not directed at children and is intended for users aged 18 and over. An adult may record medicines on behalf of a child in their care; that information belongs to the adult's account and is under their control. We do not knowingly collect data directly from children.</p>
+
+<h2>Testing releases</h2>
+<p>This version of Remeder is distributed for testing. Test builds can change quickly, and data recorded during testing may be reset between versions. Please do not rely on a test build as your only record of a medication schedule. What a test build shows for ads is described under <a href="#ads">Advertising</a>.</p>
+
+<h2>Changes to this policy</h2>
+<p>If this policy changes materially, the date at the top will be updated and the change will be announced in the app or on the store listing before it takes effect.</p>
+
+<h2>Contact</h2>
+<p>Questions, requests, or complaints about privacy: <a href="mailto:privacy@remeder.app">privacy@remeder.app</a></p>
+
+<footer>
+  Remeder — medicine reminders, dose tracking and refill alerts.<br>
+  See also the <a href="https://remeder.app/terms/">Terms of Service</a>
+  and <a href="https://remeder.app/delete-account/">how to delete your account</a>.
+</footer>
+
+</main>
+</body>
+</html>

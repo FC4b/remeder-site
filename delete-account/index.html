@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Remeder — Delete your account</title>
+<style>
+  :root {
+    --ink: #16211f;
+    --slate: #5a6b68;
+    --line: #e4e9ec;
+    --paper: #fbfaf7;
+    --accent: #2f6f6b;
+    --warn: #b4531f;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --ink: #eef2f1;
+      --slate: #a3b1ae;
+      --line: #2a3634;
+      --paper: #121817;
+      --accent: #7fc8c2;
+      --warn: #e8a273;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 48px 20px 96px;
+    background: var(--paper);
+    color: var(--ink);
+    font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  }
+  main { max-width: 720px; margin: 0 auto; }
+  h1 { font-size: 32px; line-height: 1.2; margin: 0 0 8px; letter-spacing: -0.02em; }
+  h2 { font-size: 20px; margin: 40px 0 12px; letter-spacing: -0.01em; }
+  .meta { color: var(--slate); font-size: 14px; margin: 0 0 32px; }
+  a { color: var(--accent); }
+  ul { padding-left: 20px; }
+  ol { padding-left: 22px; }
+  li { margin: 8px 0; }
+  table { border-collapse: collapse; width: 100%; margin: 16px 0; font-size: 15px; }
+  th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { font-weight: 600; }
+  .note {
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    padding: 16px 20px;
+    margin: 24px 0;
+    background: color-mix(in srgb, var(--accent) 6%, transparent);
+  }
+  .safety {
+    border: 1px solid color-mix(in srgb, var(--warn) 40%, var(--line));
+    border-radius: 16px;
+    padding: 16px 20px;
+    margin: 24px 0;
+    background: color-mix(in srgb, var(--warn) 8%, transparent);
+  }
+  .safety strong { color: var(--warn); }
+  .wrap { overflow-x: auto; }
+  footer { margin-top: 56px; padding-top: 24px; border-top: 1px solid var(--line); color: var(--slate); font-size: 14px; }
+</style>
+</head>
+<body>
+<main>
+
+<h1>Delete your Remeder account</h1>
+<p class="meta">Remeder · app.remeder.mobile · Last updated 16 December 2026</p>
+
+<p>This page explains how to delete your Remeder account and everything stored with it, what is removed, and what to do if you can no longer sign in.</p>
+
+<div class="safety">
+  <p><strong>Deletion is permanent.</strong> Your medicines, schedules, and dose history cannot be recovered afterwards. If you want to keep a record, use <strong>Profile → Privacy &amp; security → Export</strong> first — it writes your data to a file you can save or send to yourself.</p>
+</div>
+
+<h2>Delete from inside the app</h2>
+<ol>
+  <li>Open Remeder and sign in.</li>
+  <li>Go to <strong>Profile</strong>.</li>
+  <li>Open <strong>Privacy &amp; security</strong>.</li>
+  <li>Choose <strong>Delete account</strong>.</li>
+  <li>Sign in again when asked — this confirms it is really you.</li>
+  <li>Type <strong>DELETE</strong> when prompted, then choose <strong>Delete permanently</strong>.</li>
+</ol>
+<p>The wipe starts immediately and cannot be cancelled once confirmed. From that moment no device can add new data to the account, even if it is still signed in elsewhere.</p>
+
+<h2 id="plus">If you have Remeder Plus</h2>
+<div class="safety">
+  <p><strong>Check that your subscription is cancelled.</strong> Remeder Plus is billed by Google Play. When your account is deleted, Remeder asks Google Play to stop renewing each subscription it has on record for your account. The app warns you before you delete when what it knows says a subscription may still be running, or when it cannot tell. Uninstalling the app does not cancel it.</p>
+  <p>Even if no warning appears, open <a href="https://play.google.com/store/account/subscriptions" rel="noopener">Google Play Subscriptions</a>, signed in with the Google account you paid with, and check that Remeder Plus is cancelled. You can cancel it there yourself, before or after deleting your account. Refunds follow Google Play's policies; for help, write to <a href="mailto:support@remeder.app">support@remeder.app</a>.</p>
+</div>
+
+<h2>If you can no longer sign in</h2>
+<p>If you have uninstalled the app, lost access to your email address, or cannot complete the steps above, email <a href="mailto:privacy@remeder.app">privacy@remeder.app</a> from the address on the account and ask for deletion.</p>
+<p>We will confirm your request, verify that the address matches the account, and complete the deletion. Expect a reply within 30 days. Do not send your password — we will never ask for it. If you have Remeder Plus, cancel it in <a href="https://play.google.com/store/account/subscriptions" rel="noopener">Google Play Subscriptions</a> as well; the deletion asks Google Play to stop it renewing too.</p>
+
+<h2>What is deleted</h2>
+<div class="wrap">
+<table>
+  <tr><th>Data</th><th>What happens</th></tr>
+  <tr><td>Sign-in account (email address and credentials)</td><td>Deleted</td></tr>
+  <tr><td>Profiles, including name, date of birth, gender, country, blood type, allergies and conditions</td><td>Deleted</td></tr>
+  <tr><td>Medicines, courses, and schedules</td><td>Deleted</td></tr>
+  <tr><td>Dose history — taken, skipped, and missed records</td><td>Deleted</td></tr>
+  <tr><td>Your answers to the Terms and to Remeder keeping your health information, with the date and wording you agreed to</td><td>Deleted</td></tr>
+  <tr><td>Care team contacts you entered</td><td>Deleted</td></tr>
+  <tr><td>People you shared with someone, and the invitations you sent, with any note on them</td><td>Deleted, and removed from the lists of the accounts you shared them with</td></tr>
+  <tr><td>Access someone else gave you to a person, with your name and email on it</td><td>Deleted from their account, which notes that access ended because an account was deleted</td></tr>
+  <tr><td>Your phone's notification token</td><td>Deleted</td></tr>
+  <tr><td>Your plan, its coded billing identifier, any Plus given to you by hand, and Remeder's own records of your Google Play purchases</td><td>Deleted, after Remeder asks Google Play to stop the subscription renewing. Google Play keeps its own record (see below).</td></tr>
+  <tr><td>Reminders queued on your device</td><td>Cancelled and cleared</td></tr>
+  <tr><td>Settings and cached data on the device</td><td>Cleared when you sign out or uninstall</td></tr>
+</table>
+</div>
+
+<h2>What is kept, and for how long</h2>
+<p>A record that the account was deleted is kept indefinitely. It contains no medical data and no personal details beyond the internal account identifier. We keep it because it is what continues to refuse writes from a device whose sign-in token outlived the account, and because those identifiers are never reused.</p>
+<p>If someone shared a person with you and you recorded doses for them, those dose records stay in that person's history, under your name. They are part of someone else's medication record, which belongs to the account that keeps it.</p>
+<p>Remeder's server keeps ordinary request logs, which Google Cloud deletes after 30 days.</p>
+<p>If Google Play does not confirm stopping a subscription, Remeder keeps, apart from your account, that purchase's token, a hash of it, which subscription it is, and when to try again. The record is set to expire 7 days after the deletion and is removed at the next clean-up after that, or sooner once the cancellation goes through. The server's log of a failed attempt can name your account and is deleted after 30 days with the other request logs.</p>
+<p>Nothing else is retained by Remeder. Remeder has no separate analytics or crash-reporting service. Two things are held by Google under its own policies, not with your Remeder account, so deleting the account does not delete them: Google Play's record of a Remeder Plus purchase, and, on the free plan, what Google's ad software collected about your phone and how the app and its ads were used, including diagnostics such as crash logs — never your health records (see the <a href="https://remeder.app/privacy/#ads">Privacy Policy</a>). You can delete your phone's advertising ID in its settings. Ordinary infrastructure backups age out on their normal cycle and are not used to restore deleted accounts.</p>
+
+<h2>Deleting part of your data instead</h2>
+<p>You do not have to delete the whole account to remove something. Inside the app you can delete an individual medicine, a whole course, or an entire profile, and each is removed straight away. Profile details can also be edited at any time.</p>
+
+<h2>Contact</h2>
+<p>Questions or requests about deletion and privacy: <a href="mailto:privacy@remeder.app">privacy@remeder.app</a></p>
+
+<footer>
+Remeder — account deletion. See also the <a href="https://remeder.app/privacy/">Privacy Policy</a> and the <a href="https://remeder.app/terms/">Terms of Service</a>.
+</footer>
+
+</main>
+</body>
+</html>
